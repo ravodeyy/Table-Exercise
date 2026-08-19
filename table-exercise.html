@@ -3,40 +3,33 @@
 <head>
     <title>School Schedule</title>
     <style>
-        /* Mengatur posisi tabel agar berada di tengah halaman dan memberi jarak luar (margin) */
-        table {
-            margin: 30px auto; /* 30px jarak atas-bawah, auto untuk membuat posisi tengah */
-            border-collapse: collapse; /* Menyatukan garis border agar terlihat rapi */
-            width: 80%; /* Lebar tabel 80% dari layar */
-            font-family: Arial, sans-serif;
+        /* CSS sederhana buatan pemula */
+        body {
+            font-family: sans-serif;
         }
 
-        /* Memberi kelonggaran/ruang di dalam setiap sel tabel (padding) */
-        th, td {
-            padding: 12px 16px; /* 12px atas-bawah, 16px kiri-kanan */
-            text-align: center; /* Membuat teks berada di tengah sel */
-        }
-
-        /* Mengatur judul h2 agar berada di tengah */
         h2 {
             text-align: center;
-            margin-top: 20px;
-            font-family: Arial, sans-serif;
         }
 
-        /* Memberi warna latar belakang tipis pada header & footer agar lebih manis */
-        thead {
-            background-color: #f2f2f2;
+        table {
+            /* bikin tabel ke tengah */
+            margin-left: auto;
+            margin-right: auto;
+            margin-top: 30px;
         }
 
-        tfoot {
-            background-color: #f9f9f9;
-            font-weight: bold;
+        /* ngelonggarin tabel */
+        th, td {
+            padding: 10px;
+            text-align: center;
         }
     </style>
 </head>
 <body>
+
     <h2>Class X ICT Weekly Schedule</h2>
+
     <table border="1">
         <!-- TABLE HEADER -->
         <thead>
@@ -51,6 +44,7 @@
                 <th>Wednesday</th>
             </tr>
         </thead>
+
         <!-- TABLE BODY -->
         <tbody>
             <tr>
@@ -72,6 +66,7 @@
                 <td colspan="3">Web Development Project</td>
             </tr>
         </tbody>
+
         <!-- TABLE FOOTER -->
         <tfoot>
             <tr>
@@ -79,5 +74,6 @@
             </tr>
         </tfoot>
     </table>
+
 </body>
 </html>
